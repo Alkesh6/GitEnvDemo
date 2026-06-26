@@ -5,6 +5,7 @@ import org.openqa.selenium.WebDriver;
 
 public class Login {
 	
+	// Adding Login functionality for Git Commit
 	WebDriver driver;
 	
 	By username = By.id("username");
